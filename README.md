@@ -18,7 +18,7 @@ Site vitrine professionnel présentant l'équipe médicale, les services propos�
 - Audrey Selva - Infirmière
 - Sandrine Carretti - Infirmière
 - Thaïs Bongrand - Psychologue
-- Chedli Bouslama - Kinésithérapeute
+- Farouk Naïmi - Kinésithérapeute
 
 ### Spécialistes
 - Dr Patrick Girieud - Pharmacien
